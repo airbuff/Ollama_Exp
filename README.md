@@ -13,7 +13,7 @@ The notebook walks through the process of:
 ## Prerequisites
 
 * Python 3.10+
-- Ollama v0.40.22+ installed
+- Ollama v0.40.23+ installed
 * Llama 3.2 model downloaded
 * Jupyter Notebook or Jupyter Lab
 
